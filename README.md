@@ -4,6 +4,8 @@ A wealth tracker for Indian investors. Crorpus keeps mutual funds, SIPs, direct 
 
 Live at **https://crorpus.vercel.app**
 
+![Crorpus screenshot](docs/screenshots/corpus.png)
+
 It began as an eight tab Google Sheet. Rebuilding it meant auditing every formula, so the calculation engine reproduces the sheet's results and fixes the places where the sheet was wrong.
 
 ## What it does
