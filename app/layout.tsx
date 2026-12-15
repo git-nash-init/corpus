@@ -3,6 +3,7 @@ import { IBM_Plex_Sans, Newsreader } from "next/font/google";
 import "./globals.css";
 import { ThemeSync } from "@/components/ui/ThemeToggle";
 import { themeInitScript } from "@/lib/theme";
+import { TimeMachineScroll } from "@/components/TimeMachineScroll";
 
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body>
+        <TimeMachineScroll />
         <a href="#main" className="skip-link">
           Skip to main content
         </a>
